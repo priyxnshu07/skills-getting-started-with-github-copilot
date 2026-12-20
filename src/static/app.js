@@ -244,3 +244,5 @@ document.addEventListener("DOMContentLoaded", () => {
   // Initialize app
   fetchActivities();
 });
+// Step 3
+// Step 3b

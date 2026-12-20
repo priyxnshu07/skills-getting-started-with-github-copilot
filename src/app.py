@@ -62,7 +62,50 @@ activities = {
         "max_participants": 25,
         "participants": ["jake@mergington.edu", "lisa@mergington.edu", "tom@mergington.edu", "anna@mergington.edu"],
         "category": "Sports"
+    },
+    "Drama Club": {
+        "description": "Theater",
+        "schedule": "Wed 4pm",
+        "max_participants": 20,
+        "participants": [],
+        "category": "Artistic"
+    },
+    "Photography Club": {
+        "description": "Photo",
+        "schedule": "Thu 4pm",
+        "max_participants": 15,
+        "participants": [],
+        "category": "Artistic"
+    },
+    "Math Olympiad": {
+        "description": "Math",
+        "schedule": "Mon 4pm",
+        "max_participants": 15,
+        "participants": [],
+        "category": "Academic"
+    },
+    "Science Club": {
+        "description": "Science",
+        "schedule": "Fri 4pm",
+        "max_participants": 18,
+        "participants": [],
+        "category": "Academic"
+    },
+    "Soccer Team": {
+        "description": "Soccer",
+        "schedule": "Tue 4pm",
+        "max_participants": 22,
+        "participants": [],
+        "category": "Sports"
+    },
+    "Swimming Club": {
+        "description": "Swim",
+        "schedule": "Mon 4pm",
+        "max_participants": 18,
+        "participants": [],
+        "category": "Sports"
     }
+
 }
 
 
