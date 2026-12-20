@@ -245,3 +245,4 @@ document.addEventListener("DOMContentLoaded", () => {
   fetchActivities();
 });
 // Step 3
+// Step 3b
